@@ -60,3 +60,5 @@ dmypy.json
 
 # Ruff
 .ruff_cache/
+
+credentials.json
